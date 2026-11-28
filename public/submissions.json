@@ -1,5 +1,18 @@
 [
   {
+    "id": "2205234747",
+    "title": "Trips and Users",
+    "titleSlug": "trips-and-users",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1795881578",
+    "submissionDate": "2026-11-28 21:29:38",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/trips-and-users/",
+    "isPending": false
+  },
+  {
     "id": "2204547045",
     "title": "Poor Pigs",
     "titleSlug": "poor-pigs",
