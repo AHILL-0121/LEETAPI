@@ -1,5 +1,18 @@
 [
   {
+    "id": "2205730074",
+    "title": "Candy",
+    "titleSlug": "candy",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1795947750",
+    "submissionDate": "2026-11-29 15:52:30",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/candy/",
+    "isPending": false
+  },
+  {
     "id": "2205234747",
     "title": "Trips and Users",
     "titleSlug": "trips-and-users",
