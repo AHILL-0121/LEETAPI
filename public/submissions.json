@@ -1,5 +1,18 @@
 [
   {
+    "id": "2206492330",
+    "title": "Max Points on a Line",
+    "titleSlug": "max-points-on-a-line",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1796046793",
+    "submissionDate": "2026-11-30 19:23:13",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/max-points-on-a-line/",
+    "isPending": false
+  },
+  {
     "id": "2205730074",
     "title": "Candy",
     "titleSlug": "candy",
