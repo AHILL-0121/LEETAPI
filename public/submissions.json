@@ -1,5 +1,18 @@
 [
   {
+    "id": "2207183003",
+    "title": "Ugly Number III",
+    "titleSlug": "ugly-number-iii",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1796130514",
+    "submissionDate": "2026-12-01 18:38:34",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/ugly-number-iii/",
+    "isPending": false
+  },
+  {
     "id": "2206492330",
     "title": "Max Points on a Line",
     "titleSlug": "max-points-on-a-line",
