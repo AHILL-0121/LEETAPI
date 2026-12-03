@@ -1,5 +1,18 @@
 [
   {
+    "id": "2208651859",
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "titleSlug": "sort-items-by-groups-respecting-dependencies",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1796304707",
+    "submissionDate": "2026-12-03 19:01:47",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+    "isPending": false
+  },
+  {
     "id": "2207924805",
     "title": "Odd and Even Transactions",
     "titleSlug": "odd-and-even-transactions",
