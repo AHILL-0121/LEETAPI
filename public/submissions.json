@@ -1,5 +1,18 @@
 [
   {
+    "id": "2210037169",
+    "title": "Resulting String After Adjacent Removals",
+    "titleSlug": "resulting-string-after-adjacent-removals",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1796481022",
+    "submissionDate": "2026-12-05 20:00:22",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+    "isPending": false
+  },
+  {
     "id": "2209444275",
     "title": "Course Schedule",
     "titleSlug": "course-schedule",
