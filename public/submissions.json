@@ -1,5 +1,18 @@
 [
   {
+    "id": "2211633388",
+    "title": "Remove Duplicate Letters",
+    "titleSlug": "remove-duplicate-letters",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1796658546",
+    "submissionDate": "2026-12-07 21:19:06",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/remove-duplicate-letters/",
+    "isPending": false
+  },
+  {
     "id": "2210037169",
     "title": "Resulting String After Adjacent Removals",
     "titleSlug": "resulting-string-after-adjacent-removals",
