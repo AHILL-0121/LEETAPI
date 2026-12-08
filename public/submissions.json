@@ -1,5 +1,18 @@
 [
   {
+    "id": "2212396067",
+    "title": "Find Smallest Letter Greater Than Target",
+    "titleSlug": "find-smallest-letter-greater-than-target",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1796739008",
+    "submissionDate": "2026-12-08 19:40:08",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/find-smallest-letter-greater-than-target/",
+    "isPending": false
+  },
+  {
     "id": "2211633388",
     "title": "Remove Duplicate Letters",
     "titleSlug": "remove-duplicate-letters",
