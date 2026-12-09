@@ -1,5 +1,18 @@
 [
   {
+    "id": "2213027479",
+    "title": "Minimum Size Subarray Sum",
+    "titleSlug": "minimum-size-subarray-sum",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1796807651",
+    "submissionDate": "2026-12-09 14:44:11",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+    "isPending": false
+  },
+  {
     "id": "2212396067",
     "title": "Find Smallest Letter Greater Than Target",
     "titleSlug": "find-smallest-letter-greater-than-target",
