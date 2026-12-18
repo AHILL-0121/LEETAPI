@@ -1,5 +1,18 @@
 [
   {
+    "id": "2219973494",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "titleSlug": "minimum-cost-to-divide-array-into-subarrays",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1797612711",
+    "submissionDate": "2026-12-18 22:21:51",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+    "isPending": false
+  },
+  {
     "id": "2219117304",
     "title": "Longest Arithmetic Sequence After Changing At Most One Element",
     "titleSlug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
