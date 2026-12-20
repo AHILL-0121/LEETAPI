@@ -1,5 +1,18 @@
 [
   {
+    "id": "2221193599",
+    "title": "Sum of Subarray Ranges",
+    "titleSlug": "sum-of-subarray-ranges",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1797771534",
+    "submissionDate": "2026-12-20 18:28:54",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "isPending": false
+  },
+  {
     "id": "2219973494",
     "title": "Minimum Cost to Divide Array Into Subarrays",
     "titleSlug": "minimum-cost-to-divide-array-into-subarrays",
