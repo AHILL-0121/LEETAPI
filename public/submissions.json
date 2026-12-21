@@ -1,5 +1,18 @@
 [
   {
+    "id": "2221878601",
+    "title": "Check if an Original String Exists Given Two Encoded Strings",
+    "titleSlug": "check-if-an-original-string-exists-given-two-encoded-strings",
+    "status": 10,
+    "language": "unknown",
+    "timestamp": "1797860079",
+    "submissionDate": "2026-12-21 19:04:39",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+    "isPending": false
+  },
+  {
     "id": "2221193599",
     "title": "Sum of Subarray Ranges",
     "titleSlug": "sum-of-subarray-ranges",
